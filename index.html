@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>food munch</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link
+      rel="icon"
+      href="https://tse2.mm.bing.net/th/id/OIP.ymoBfXCSqxaW--qbZJDyLwHaHa?cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="h-[55px] w-full flex justify-between">
+      <div class="h-[55px] w-[10%] flex justify-center align-center">
+        <img
+          src="https://tse2.mm.bing.net/th/id/OIP.ymoBfXCSqxaW--qbZJDyLwHaHa?cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3"
+          class="h-[45px] w-[45px] rounded-[50%]"
+          alt=""
+        />
+      </div>
+      <div class="h-[55px] flex items-center w-[20%]">
+        <div class="w-[100%] h-[45px] bg-white flex items-center">
+          <input
+            type="search"
+            placeholder="search food item"
+            class="w-[90%] rounded-s-[20px] bg-green-200 py-3 text-center"
+          />
+          <i
+            class="fa-solid fa-magnifying-glass bg-amber-300 h-[45px] w-full rounded-e-[20px]"
+            style="
+              width: 10%;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+            "
+          ></i>
+        </div>
+      </div>
+      <div class="h-[55px] w-[50%]">
+        <ul class="flex justify-evenly items-center h-[55px] w-[100%]">
+          <a href=""> <li>home</li></a>
+          <a href=""><li>about</li></a>
+          <a href=""><li>menu</li></a>
+          <a href="">
+            <li class="bg-green-400 text-white rounded-xl px-7 py-1 font-bold">
+              login
+            </li></a
+          >
+        </ul>
+      </div>
+      <div
+        class="h-[55px] w-[10%] bg-red-100 flex justify-center align-center hidden"
+      >
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </header>
+    <section
+      class="w-full h-screen flex items-center justify-center bg-gray-100"
+    >
+      <div
+        class="w-[1100px] h-[400px] bg-[#3b2115] rounded-xl flex overflow-hidden"
+      >
+        <div class="w-1/2 p-12 flex flex-col justify-center text-white">
+          <h3 class="text-4xl italic mb-2">Super</h3>
+
+          <h1 class="text-6xl font-bold text-yellow-400 leading-none mb-4">
+            DELICIOUS
+          </h1>
+
+          <p class="text-3xl font-semibold mb-8">FOOD MENU</p>
+
+          <button
+            class="bg-yellow-400 text-black font-bold px-8 py-3 rounded-full w-fit hover:bg-yellow-300 transition"
+          >
+            ORDER NOW
+          </button>
+        </div>
+
+        <div class="w-1/2 relative flex items-center justify-center">
+          <div
+            class="absolute top-8 right-10 bg-white text-black w-24 h-24 rounded-full flex items-center justify-center text-3xl font-bold shadow-lg"
+          >
+            $80
+          </div>
+
+          <img
+            src="https://pngimg.com/uploads/pasta/pasta_PNG58.png"
+            alt="food"
+            class="w-[350px] object-contain z-10"
+          />
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
